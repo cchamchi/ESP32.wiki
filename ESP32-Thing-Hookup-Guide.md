@@ -75,6 +75,6 @@ The ESP32 Thing ships without anything soldered into the header pins – ensurin
 
 What you solder to the ESP32 Thing’s I/O pins is completely up to you. The header rows are breadboard-compatible, so you may want to solder male headers in. (Mildly satisfying: the ESP32 Thing’s pair of 20-pin headers means you can get the most out of our 40-pin header strips.)
 
-![]https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/5/0/7/esp32-thing_2.jpg
+![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/5/0/7/esp32-thing_2.jpg)
 
 ![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/5/0/7/esp32-thing-project.jpg)
