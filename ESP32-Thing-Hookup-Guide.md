@@ -39,3 +39,42 @@ And, thanks to the chip’s pin multiplexing feature, those peripherals can be c
 There are, however, a few hardware features – namely the ADC and DAC – which are assigned static pins. The graphical reference below helps demonstrate where you can find those peripherals (click to embiggen!).
 
 ![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/5/0/7/esp32-thing-graphical-datasheet-v02.png)
+
+One I2C, two of the UART interfaces, and one of the SPI interfaces can be assigned to any pin your project requires.
+
+    Input Only Pins: 34-39
+    Pins 34, 35, 36, 37, 38 and 39 cannot be configured as outputs, but they can be used as either digital inputs, 
+    analog inputs, or for other unique purposes. Also note that they do not have internal pull-up or pull-down 
+    resistors, like the other I/O pins.
+
+    GPIO pins 36-39 are an integral part of the ultra low noise pre-amplifier for the ADC – they are wired up to 
+    270pF capacitors, which help to configure the sampling time and noise of the pre-amp.
+
+    Schematic close up of pins 34-39
+
+![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/5/0/7/schematic-crop-34-39.png)
+
+    From the ESP32 Thing Schematic: GPIO 36-39 are tied together with caps. Those and pins 34 and 35 are input only!
+
+# Powering the ESP32 Thing
+
+The two main power inputs to the ESP32 Thing are USB and a single-cell lithium-polymer (LiPo) battery. If both USB and the LiPo are plugged into the board, the onboard charge controller will charge the LiPo battery at a rate of up to 500mA.
+
+    The ESP32's operating voltage range is 2.2 to 3.6V. Under normal operation the ESP32 Thing will power the chip 
+    at 3.3V. The I/O pins are not 5V-tolerant! If you interface the board with 5V (or higher) components, you'll 
+    need to do some level shifting.
+
+The 3.3V regulator on the ESP32 Thing can reliably supply up to 600mA, which should be more than enough overhead for most projects. The ESP32 can pull as much as 250mA during RF transmissions, but we’ve generally measured it to consume around 150mA – even while actively transmitting over WiFi. The output of the regulator is also broken out to the sides of the board – the pins labeled “3V3.” These pins can be used to supply external components.
+
+![](https://cdn.sparkfun.com/assets/learn_tutorials/5/0/7/esp32-power-signals.jpg)
+
+In addition to USB and battery connectors, the VBAT, and VUSB pins are all broken out to both sides of the board. These pins can be used as an alternative supply input to the Thing. The maximum, allowable voltage input to VUSB is 6V, and VBAT should not be connected to anything other than a LiPo battery. Alternatively, if you have a regulated voltage source between 2.2V and 3.6V, the “3V3” lines can be used to directly supply the ESP32 and its peripherals.
+
+# Assembly Tips
+The ESP32 Thing ships without anything soldered into the header pins – ensuring that you can mold the board to best fit your project. To use the chip’s pins you’ll need to solder something to the I/O and power rail vias broken out to either side of the board.
+
+What you solder to the ESP32 Thing’s I/O pins is completely up to you. The header rows are breadboard-compatible, so you may want to solder male headers in. (Mildly satisfying: the ESP32 Thing’s pair of 20-pin headers means you can get the most out of our 40-pin header strips.)
+
+![]https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/5/0/7/esp32-thing_2.jpg
+
+![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/5/0/7/esp32-thing-project.jpg)
