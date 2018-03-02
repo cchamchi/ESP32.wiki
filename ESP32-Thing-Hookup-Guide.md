@@ -3,7 +3,7 @@ SparkFun ESP32는 인기를 끌어던 ESP8266의 Super-charged 버전인 Espress
 
 ![](https://cdn.sparkfun.com/r/500-500/assets/parts/1/1/5/6/4/13907-01.jpg)
 
-The SparkFun ESP32 Thing equips the ESP32 with everything necessary to program, run, and develop on the wonderchip. In addition to the WiFi/BLE SoC, the Thing includes an FTDI FT231x, which converts USB to serial, and allows your computer to program and communicate with the microcontroller. It also features a lithium-polymer (LiPo) battery charger, so your ESP32 project can be truly wireless. Additionally, the board includes a handful of LEDs and buttons to aid in your development.
+SparkFun ESP32 Things 는 ESP32를 포함하여 프로그래밍, 실행 및 개발에 필요한 모든 것을 제공하고 있습니다.  WiFi/BLE SoC외에도 FTDIFT232x1x가 포함되어 있어 USB를 직렬로 변환하고 컴퓨터에서 마이크로 컨트롤러를 프로그래밍하고 통신할 수 있습니다. 또한 리튬 폴리머 배터리 충전기를 갖추고 있으므로, ESP32프로젝트는 진정 무선일 수 있습니다. 또한 보드에는 개발에 도움이 되는 몇개의 LED와 버튼이 포함되어 있습니다.
 
 # Hardware Overview
 
