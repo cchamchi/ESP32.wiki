@@ -59,6 +59,7 @@ One I2C, two of the UART interfaces, and one of the SPI interfaces can be assign
 # Powering the ESP32 Thing
 
 The two main power inputs to the ESP32 Thing are USB and a single-cell lithium-polymer (LiPo) battery. If both USB and the LiPo are plugged into the board, the onboard charge controller will charge the LiPo battery at a rate of up to 500mA.
+ESP32 Things에 대한 두가지 주요 전력 입력은 USB와 단일 셀 리튬 폴리머 배터리입니다. USB와 Lipo가 보드에 모두 연결되어 있는 경우에는 내장형 충전 컨트롤러가 최대 500mA의 속도로 Lipo배터리를 충전합니다.
 
     The ESP32's operating voltage range is 2.2 to 3.6V. Under normal operation the ESP32 Thing will power the chip 
     at 3.3V. The I/O pins are not 5V-tolerant! If you interface the board with 5V (or higher) components, you'll 
