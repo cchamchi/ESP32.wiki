@@ -14,7 +14,7 @@ Espressif’의 공식 ESP32 Arduino core는 여기에 host되고 있습니다. 
 # Windows
 ### Clone or Download the Core
 
-ESP32 board definitions을 인스톨 하기 위해서  esp32-arduino repository를 다운로드 하여 Arduino sketchbook directory에 있는  “hardware/espressif/esp32”에 복사하여야 합니다.esp32-arduino repository를 다운로드하는 방법은 git command line tool을 사용하거나  Github에서 직접 다운로드 하는 방법이 있습니다. 여기서는 접근하기 쉬운 후자로 설명하겠습니다.  
+ESP32 board definitions을 인스톨 하기 위해서  esp32-arduino repository를 다운로드 하여 Arduino sketchbook directory에  “hardware/espressif/esp32”폴더를 만들고 복사하여야 합니다.esp32-arduino repository를 다운로드하는 방법은 git command line tool을 사용하거나  Github에서 직접 다운로드 하는 방법이 있습니다. 여기서는 접근하기 쉬운 후자로 설명하겠습니다.  
 
 Github에서 직접 다운로드하기 위해 [arduino-esp-master.zip](https://github.com/espressif/arduino-esp32/archive/master.zip)를 클릭하세요.(or click “Download” > “Download ZIP” on the GitHub page), 그리고 unzip한후에 Arduino sketchbook directory에 있는  “hardware/espressif/esp32”에 복사 합니다.  
 
