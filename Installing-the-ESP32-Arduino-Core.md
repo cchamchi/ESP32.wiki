@@ -28,3 +28,45 @@ Github에서 직접 다운로드하기 위해 [arduino-esp-master.zip](https://g
 
 ![](https://cdn.sparkfun.com/assets/learn_tutorials/5/0/7/esp32-get-folder-windows.png)
 
+# Arduino Example: Blink
+
+With the ESP32 Arduino core installed, you’re ready to begin programming. If you haven’t already, plug the ESP32 Thing into your computer using a micro-B USB cable.
+
+![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/5/0/7/esp32-thing-breadboard.jpg)
+
+Once the board is plugged in (and drivers installed), it should be assigned a unique port identifier. On Windows machines, this will be something like “COM#”, and on Macs or Linux computers it will come in the form of “/dev/tty.usbserial-XXXXXX.”
+
+# Select the Board and Port
+
+Once the ESP32 Arduino core is installed, you should see an “ESP32 Dev Module” option under your “Tools” > “Board” menu. Select that.
+
+![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/5/0/7/arduino-board-select.png)
+
+Then select your ESP32 Thing’s serial port under the “Tools” > “Port” menu.
+
+![](https://cdn.sparkfun.com/assets/learn_tutorials/5/0/7/arduino-port-select.png)
+
+You can also select the “Upload Speed”. 921600 baud – the fastest selectable rate – will get the code loaded onto your ESP32 the fastest, but may fail to upload once-in-a-while. (It’s still way worth it for the speed increase!)
+
+# Loading Blink
+
+To make sure your toolchain and board are properly set up, we’ll upload the simplest of sketches – Blink! The LED attached to GPIO 5 is perfect for this test. Plus, with the ESP32 attached to your computer, it’s a good time to test out serial. Copy and paste the example sketch below, into a fresh Arduino sketch:
+
+    int ledPin = 5;
+
+    void setup()
+    {
+        pinMode(ledPin, OUTPUT);
+        Serial.begin(115200);
+    }
+
+    void loop()
+    {
+        Serial.println("Hello, world!");
+        digitalWrite(ledPin, HIGH);
+        delay(500);
+        digitalWrite(ledPin, LOW);
+        delay(500);
+    }
+
+
