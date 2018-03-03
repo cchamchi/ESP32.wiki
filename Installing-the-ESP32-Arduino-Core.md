@@ -2,7 +2,7 @@
 
 https://learn.sparkfun.com/tutorials/esp32-thing-hookup-guide#installing-the-esp32-arduino-core
 
-ES32의 Tensilica코어 pair는 ARM또는 AVR이 아닌 Xtensal 기반의 코어입니다. 다행히도, 아직도 ESP32용으로 사용할 수 있는 GNU컴파일러가 있어 개발 환경이 대폭 개선될 수 있다! 본 자습서의 나머지 부분에서는 ESP32지원을 받는 아르 뒤노 IDE의 설정에 대해 설명하고, Wi-Fi가용 마이크로 컨트롤러를 처음 접하는데 필요한 간단한 예제 스케치를 설명합니다.
+ESP32의 Tensilica코어 pair는 ARM또는 AVR이 아닌 Xtensal 기반의 코어입니다. 다행히도, 아직도 ESP32용으로 사용할 수 있는 GNU컴파일러가 있어 개발 환경이 대폭 개선될 수 있다! 본 자습서의 나머지 부분에서는 ESP32지원을 받는 아르 뒤노 IDE의 설정에 대해 설명하고, Wi-Fi가용 마이크로 컨트롤러를 처음 접하는데 필요한 간단한 예제 스케치를 설명합니다.
 
 복잡한 오버 헤드를 추상화함에 있어, ESP32용 아두이노 IDE는 몇가지 기능에 액세스 할수가 없습니다. ESP32용 고급 툴체인을 직접 설치하고 싶다면 
 [ Espressif's esp-idf GitHub repository ](https://github.com/espressif/esp-idf)를 추천합니다. IoT 
