@@ -6,7 +6,9 @@
 [Fritzing](https://github.com/cchamchi/images/blob/master/ESP32_MPU6050.fzz) 파일 다운 로드
 
 VCC : 3.3V를 MPU6050의 3.3V와 연결
+
 SDA : pin 21
+
 SCL : pin 22
 
 
