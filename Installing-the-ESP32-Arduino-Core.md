@@ -38,7 +38,7 @@ Once the board is plugged in (and drivers installed), it should be assigned a un
 
 # Select the Board and Port
 
-Once the ESP32 Arduino core is installed, you should see an “ESP32 Dev Module” option under your “Tools” > “Board” menu. Select that.
+Once the ESP32 Arduino core is installed, you should see an “SparkFun ESP32 Thing” option under your “Tools” > “Board” menu. Select that.
 
 ![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/5/0/7/arduino-board-select.png)
 
