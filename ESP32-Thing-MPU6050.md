@@ -18,5 +18,8 @@ MPU6050은 I2C통신을 사용합니다. 따라서 I2C라이브러리와 MPU6050
 
 [여기](https://github.com/jrowberg/i2cdevlib/archive/master.zip)를 클릭하여 i2cdevlib-master.zip을 다운받고 압축을 풀면 arduino 폴더안에 I2Cdev 와   MPU6050 폴더를 복사하여 arduino/library 폴더에 붙여넣습니다.
 
+위 라이브러리는 arduino를 위한 것이라서 ESP32 Thing에서 사용하려 할때 2가지 에러가 발생합니다.
+
+
 
 
