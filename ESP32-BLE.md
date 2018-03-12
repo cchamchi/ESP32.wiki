@@ -1,3 +1,5 @@
+https://github.com/nkolban/ESP32_BLE_Arduino
+
 https://github.com/nkolban/esp32-snippets/issues/230
 
 http://www.hardcopyworld.com/gnuboard5/bbs/board.php?bo_table=lecture_tip&wr_id=20
@@ -57,14 +59,13 @@ Peripheral 장치는 31바이트 정도의 작은 데이터를 실어서 게시(
 
 자세한 설명이 이어지기 전에 곧 언급될 주요 용어들과 컨셉을 소개합니다.
 
-GATT (Generic Attribute Profile) : GATT는 두 BLE 장치간에 Service, Characteristic 을 이용해서 데이터를 주고 받는 방법을 정의한 것입니다.
-Attribute Protocol (ATT) : GATT는 ATT의 최상위 구현체이며 GATT/ATT로 참조되기도 합니다. 각각의 속성(Attribute)은 UUID를 가지며 128비트로 구성됩니다. ATT에 의해 부여된 속성은 특성(characteristic)과 서비스(Service)를 결정합니다.
-Characteristic : 하나의 특성(characteristic)은 하나의 값과 n개의 디스크립터를 포함합니다.
-Descriptor : 디스크립터는 특성의 값을 기술합니다.
-Service : 하나의 서비스는 특성들의 집합입니다. 예를 들어 "Heart Rate Monitor"라고 불리는 서비스를 가지고 있다면 그 서비스는 "heart rate measurement"같은 특성을 포함합니다.
+* GATT (Generic Attribute Profile) : GATT는 두 BLE 장치간에 Service, Characteristic 을 이용해서 데이터를 주고 받는 방법을 정의한 것입니다.
+* Attribute Protocol (ATT) : GATT는 ATT의 최상위 구현체이며 GATT/ATT로 참조되기도 합니다. 각각의 속성(Attribute)은 UUID를 가지며 128비트로 구성됩니다. ATT에 의해 부여된 속성은 특성(characteristic)과 서비스(Service)를 결정합니다.
+* Characteristic : 하나의 특성(characteristic)은 하나의 값과 n개의 디스크립터를 포함합니다.
+* Descriptor : 디스크립터는 특성의 값을 기술합니다.
+* Service : 하나의 서비스는 특성들의 집합입니다. 예를 들어 "Heart Rate Monitor"라고 불리는 서비스를 가지고 있다면 그 서비스는 "heart rate measurement"같은 특성을 포함합니다.
 
-GATT-based profile의 리스트와 서비스는 bluetooth.org 에서 확인할 수 있습니다.
-
+`GATT-based profile의 리스트와 서비스는 bluetooth.org 에서 확인할 수 있습니다.`
  
 
 # 역할에 따른 구분 (복습)
