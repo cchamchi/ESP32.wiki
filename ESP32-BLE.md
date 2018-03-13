@@ -1,3 +1,5 @@
+http://eleccelerator.com/tutorial-about-usb-hid-report-descriptors/
+
 https://github.com/nkolban/ESP32_BLE_Arduino
 
 https://github.com/nkolban/esp32-snippets/issues/230
