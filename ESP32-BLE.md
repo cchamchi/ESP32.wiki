@@ -1,3 +1,5 @@
+https://github.com/jpbrucker/BLE_HID/blob/master/BLE_HID/HIDServiceBase.cpp
+
 http://eleccelerator.com/tutorial-about-usb-hid-report-descriptors/
 
 https://github.com/nkolban/ESP32_BLE_Arduino
