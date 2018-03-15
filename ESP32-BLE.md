@@ -8,6 +8,8 @@ https://github.com/nkolban/esp32-snippets/issues/230
 
 http://www.hardcopyworld.com/gnuboard5/bbs/board.php?bo_table=lecture_tip&wr_id=20
 
+https://medium.com/zoyi-blog/bluetooth-low-energy-ble-84b03705ffca    설명 좋다
+
 ![](http://www.hardcopyworld.com/gnuboard5/data/file/lecture_tip/1030719486_gMb1Td7R_Bluetooth_4.jpg)
 
 BLE 블루투스 모듈을 이용해서 다양한 앱과 장치를 만들기 위해서는 먼저 BLE 의 구조와 컨셉, 스펙에 대해서 이해할 필요가 있습니다. 국내외의 자료 중 비교적 이해가 쉬운 자료들을 정리했습니다.
